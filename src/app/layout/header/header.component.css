@@ -1,0 +1,76 @@
+.header {
+  width: 100%;
+  border-bottom: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+.auth-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.link {
+  cursor: pointer;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  color: #999;
+}
+
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #0b3d91;
+}
+
+.search-container {
+  display: flex;
+  width: 40%;
+}
+
+.search-container input {
+  flex: 1;
+  padding: 8px;
+}
+
+.search-container button {
+  padding: 8px 12px;
+  background: #ff6b00;
+  color: white;
+  border: none;
+}
+
+.actions a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  padding: 10px 15px;
+  background: #f5f7fa;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #0b3d91;
+  font-weight: 500;
+}
