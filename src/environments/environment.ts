@@ -1,4 +1,10 @@
 export const environment = {
+
     production: false,
-    baseUrl: 'http://localhost:8080'
+
+    apiUrls: {
+
+        auth:
+            'http://localhost:8081/api/auth'
+    }
 };

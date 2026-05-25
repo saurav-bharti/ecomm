@@ -1,0 +1,27 @@
+<h2>Signup</h2>
+
+<form [formGroup]="signupForm">
+
+    <input type="text" placeholder="Name" formControlName="name">
+
+    <br><br>
+
+    <input type="email" placeholder="Email" formControlName="email">
+
+    <br><br>
+
+    <input type="password" placeholder="Password" formControlName="password">
+
+    <br><br>
+
+    <input type="text" placeholder="Phone" formControlName="phone">
+
+    <br><br>
+
+    <button type="button" (click)="onSignup()">
+
+        Signup
+
+    </button>
+
+</form>

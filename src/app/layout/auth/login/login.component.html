@@ -1,0 +1,12 @@
+<form [formGroup]="loginForm">
+
+    <input type="email" formControlName="email" placeholder="Enter Email">
+
+    <input type="password" formControlName="password" placeholder="Enter Password">
+
+    <button type="button" (click)="onLogin()">
+
+        Login
+    </button>
+
+</form>
